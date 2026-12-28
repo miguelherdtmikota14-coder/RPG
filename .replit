@@ -1,0 +1,8 @@
+run = "javac -d out src/rpg/*.java && java -cp out rpg.RPG"
+language = "java"
+
+[nix]
+channel = "stable-22_11"
+
+[deployment]
+run = ["sh", "-c", "javac -d out src/rpg/*.java && java -cp out rpg.RPG"]
